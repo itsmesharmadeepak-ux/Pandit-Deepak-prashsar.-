@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pandit Deepak Sharma | Karnal</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,"Noto Sans Devanagari",sans-serif;
+  background:#fff8ec;
+  color:#222;
+}
+nav{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:#071b41;
+  padding:16px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 4px 20px #0003;
+}
+.logo{
+  color:#fff;
+  font-size:22px;
+  font-weight:bold;
+}
+.logo span{color:#f6c453}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:22px;
+}
+.call-nav{
+  background:#e87518;
+  padding:10px 18px;
+  border-radius:25px;
+}
+.hero{
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:50px 20px;
+  color:white;
+  background:
+    radial-gradient(circle,#16498c,#071b41 65%);
+}
+.om{
+  font-size:90px;
+  color:#f6c453;
+  margin-bottom:10px;
+}
+.hero h1{
+  font-size:clamp(42px,8vw,75px);
+  margin-bottom:15px;
+}
+.hero h1 span{color:#f6c453}
+.hero p{
+  max-width:750px;
+  margin:auto;
+  font-size:20px;
+  line-height:1.8;
+}
+.badge{
+  display:inline-block;
+  border:1px solid #f6c453;
+  color:#f6c453;
+  border-radius:30px;
+  padding:9px 20px;
+  margin-bottom:20px;
+}
+.buttons{
+  margin-top:30px;
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.btn{
+  text-decoration:none;
+  padding:15px 25px;
+  border-radius:30px;
+  font-weight:bold;
+  transition:.3s;
+}
+.btn:hover{transform:translateY(-4px)}
+.call{
+  background:#e87518;
+  color:white;
+}
+.whatsapp{
+  background:#18b957;
+  color:white;
+}
+.email{
+  background:white;
+  color:#071b41;
+}
+section{padding:80px 6%}
+.title{
+  text-align:center;
+  margin-bottom:45px;
+}
+.title h2{
+  color:#071b41;
+  font-size:38px;
+}
+.title p{
+  color:#666;
+  margin-top:10px;
+}
+.services{
+  max-width:1150px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:24px;
+}
+.card{
+  background:white;
+  padding:32px 24px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 10px 35px #071b4115;
+  border-bottom:4px solid #f6c453;
+  transition:.3s;
+}
+.card:hover{transform:translateY(-8px)}
+.icon{
+  font-size:42px;
+  margin-bottom:15px;
+}
+.card h3{
+  color:#071b41;
+  margin-bottom:10px;
+}
+.card p{
+  color:#666;
+  line-height:1.7;
+}
+.about{
+  background:#071b41;
+  color:white;
+}
+.about-box{
+  max-width:850px;
+  margin:auto;
+  text-align:center;
+}
+.about h2{
+  color:#f6c453;
+  font-size:40px;
+  margin-bottom:20px;
+}
+.about p{
+  line-height:1.9;
+  font-size:18px;
+  color:#e5eaf5;
+}
+.contact{
+  max-width:850px;
+  margin:auto;
+  background:white;
+  padding:40px;
+  border-radius:25px;
+  box-shadow:0 10px 40px #071b4115;
+  text-align:center;
+}
+.contact h2{
+  color:#071b41;
+  font-size:35px;
+  margin-bottom:25px;
+}
+.info{
+  line-height:2;
+  font-size:18px;
+}
+.info a{
+  color:#e87518;
+  text-decoration:none;
+}
+.cta{
+  background:linear-gradient(135deg,#071b41,#0e3b78);
+  color:white;
+  text-align:center;
+}
+.cta h2{
+  color:#f6c453;
+  font-size:38px;
+  margin-bottom:15px;
+}
+.cta p{margin-bottom:25px}
+footer{
+  background:#030e25;
+  color:#bbb;
+  text-align:center;
+  padding:30px 15px;
+}
+footer h3{
+  color:white;
+  margin:8px 0;
+}
+footer a{
+  color:#f6c453;
+}
+.float-call,.float-wa{
+  position:fixed;
+  bottom:20px;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  text-decoration:none;
+  font-size:25px;
+  z-index:999;
+  box-shadow:0 5px 20px #0005;
+}
+.float-call{
+  left:18px;
+  background:#e87518;
+}
+.float-wa{
+  right:18px;
+  background:#18b957;
+}
+@media(max-width:700px){
+  nav{
+    padding:14px 5%;
+  }
+  nav .links{display:none}
+  .hero{min-height:85vh}
+  .hero p{font-size:17px}
+  section{padding:60px 5%}
+  .title h2{font-size:30px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="logo">ॐ <span>Pandit Deepak Sharma</span></div>
+
+  <div class="links">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="call-nav" href="tel:8307935547">📞 Call Now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div>
+    <div class="om">ॐ</div>
+
+    <div class="badge">
+      🙏 धार्मिक पूजा-पाठ एवं कर्मकांड • Karnal
+    </div>
+
+    <h1>
+      Pandit <span>Deepak Sharma</span>
+    </h1>
+
+    <p>
+      धार्मिक पूजा-पाठ, रीति-रिवाज एवं कर्मकांड
+      पारंपरिक विधि-विधान और श्रद्धा के साथ।
+    </p>
+
+    <div class="buttons">
+      <a class="btn call" href="tel:8307935547">
+        📞 Call Now
+      </a>
+
+      <a class="btn whatsapp"
+         href="https://wa.me/918307935547">
+        💬 WhatsApp
+      </a>
+
+      <a class="btn email"
+         href="mailto:astrologerprashar@gmail.com">
+        ✉️ Email
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- SERVICES -->
+<section id="services">
+
+  <div class="title">
+    <h2>हमारी धार्मिक सेवाएँ</h2>
+    <p>रीति-रिवाज एवं विधि-विधान के अनुसार धार्मिक सेवाएँ</p>
+  </div>
+
+  <div class="services">
+
+    <div class="card">
+      <div class="icon">🪔</div>
+      <h3>धार्मिक पूजा-पाठ</h3>
+      <p>
+        विभिन्न शुभ अवसरों के लिए धार्मिक पूजा-पाठ।
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔥</div>
+      <h3>हवन एवं यज्ञ</h3>
+      <p>
+        पारंपरिक विधि-विधान के अनुसार हवन एवं यज्ञ।
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏠</div>
+      <h3>गृह प्रवेश</h3>
+      <p>
+        नए घर में प्रवेश के लिए गृह प्रवेश पूजा।
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💍</div>
+      <h3>विवाह संस्कार</h3>
+      <p>
+        विवाह एवं शुभ संस्कारों के लिए पूजा।
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🙏</div>
+      <h3>सत्यनारायण पूजा</h3>
+      <p>
+        सत्यनारायण कथा एवं पूजा विधि-विधान से।
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📿</div>
+      <h3>कर्मकांड</h3>
+      <p>
+        रीति-रिवाज के अनुसार कर्मकांड संबंधी सेवाएँ।
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌺</div>
+      <h3>विशेष अनुष्ठान</h3>
+      <p>
+        धार्मिक अवसरों के लिए विशेष अनुष्ठान।
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌞</div>
+      <h3>शुभ कार्य पूजा</h3>
+      <p>
+        शुभ कार्यों एवं धार्मिक संस्कारों के लिए पूजा।
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-box">
+
+    <h2>श्रद्धा • संस्कार • सेवा</h2>
+
+    <p>
+      पंडित दीपक शर्मा, करनाल में धार्मिक पूजा-पाठ,
+      रीति-रिवाज एवं कर्मकांड संबंधी सेवाओं के लिए
+      संपर्क करें। धार्मिक कार्य पारंपरिक विधि-विधान
+      और श्रद्धा के साथ संपन्न कराने का प्रयास किया जाता है।
+    </p>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+  <div class="title">
+    <h2>संपर्क करें</h2>
+    <p>पूजा-पाठ एवं धार्मिक सेवाओं के लिए आज ही संपर्क करें</p>
+  </div>
+
+  <div class="contact">
+
+    <h2>Pandit Deepak Sharma</h2>
+
+    <div class="info">
+      📍 <b>City:</b> Karnal, Haryana<br>
+
+      📞 <b>Phone:</b>
+      <a href="tel:8307935547">8307935547</a><br>
+
+      ✉️ <b>Email:</b>
+      <a href="mailto:astrologerprashar@gmail.com">
+        astrologerprashar@gmail.com
+      </a>
+    </div>
+
+    <div class="buttons">
+
+      <a class="btn call" href="tel:8307935547">
+        📞 Call Now
+      </a>
+
+      <a class="btn whatsapp"
+         href="https://wa.me/918307935547">
+        💬 WhatsApp
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+
+  <h2>शुभ कार्य की शुरुआत शुभ संकल्प से करें 🙏</h2>
+
+  <p>
+    धार्मिक पूजा-पाठ एवं कर्मकांड के लिए संपर्क करें।
+  </p>
+
+  <a class="btn call" href="tel:8307935547">
+    📞 Call Now — 8307935547
+  </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <div style="font-size:38px;color:#f6c453;">ॐ</div>
+
+  <h3>Pandit Deepak Sharma</h3>
+
+  <p>Dharmik Puja Path • Riti Rivaj • Karmkand</p>
+
+  <p style="margin-top:10px;">
+    📍 Karnal, Haryana
+  </p>
+
+  <p style="margin-top:7px;">
+    📞 <a href="tel:8307935547">8307935547</a>
+  </p>
+
+  <p style="margin-top:7px;">
+    ✉️
+    <a href="mailto:astrologerprashar@gmail.com">
+      astrologerprashar@gmail.com
+    </a>
+  </p>
+
+  <p style="margin-top:20px;font-size:12px;">
+    © 2026 Pandit Deepak Sharma. All Rights Reserved.
+  </p>
+
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a class="float-call"
+   href="tel:8307935547"
+   aria-label="Call">
+  📞
+</a>
+
+<a class="float-wa"
+   href="https://wa.me/918307935547"
+   aria-label="WhatsApp">
+  💬
+</a>
+
+</body>
+  </html>
